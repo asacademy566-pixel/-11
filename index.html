@@ -1,0 +1,307 @@
+-<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>استبيان شاغر ميسرين/ات </title>
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- جدول الرأس -->
+<header class="page-header">
+    <div class="header-container">
+        <table class="academy-header">
+            <tr>
+                <td class="logo">
+                    <img src="unnamed.jpg" alt="شعار الأكاديمية" width="60">
+                </td>
+                <td class="academy-name"> Administrative services </td>
+            </tr>
+        </table>
+    </div>
+</header>
+  <!-- جسم الاستبيان -->
+    <main class="container">
+        <section class="card">
+            <header class="card-header">
+                <div class="title">
+                    <h1>الأكاديمية التدريبية للخدمات الإدارية Administarative services: </h1>
+                    <hr>
+                    <p>
+                        # مكتب الميسرين/ات التدريبات
+
+                    </p>
+                      <hr>
+                    <p class="subtitle">الرجاء تعبئة البيانات التالية بدقة لتقديم طلبك للوظيفة</p>
+                </div>
+            </header>
+
+            <form class="survey-form" action="#" method="post" novalidate>
+                <!-- مجموعة معلومات شخصية -->
+                <fieldset>
+                
+
+                    <label for="fullName"> الاسم بالكامل باللغة العربية<span class="required">*</span></label>
+                    <input id="fullName" name="fullName" type="text" placeholder="نص الإجابة قصير" required>
+         </fieldset>
+           <fieldset>
+                
+
+                    <label for="fullName"> الاسم بالكامل باللغة الانجليزية<span class="required">*</span></label>
+                    <input id="fullName" name="fullName" type="text" placeholder="نص الإجابة قصير" required>
+         </fieldset>
+         
+           <fieldset>  <p class="question">الجنس<span class="required">*</span> </p>
+                    <div class="radio-group">
+                        <label><input type="radio" name="branding" value="ذكر" required> ذكر</label>
+                        <br>
+                        <label><input type="radio" name="branding" value="أنثى" > أنثى</label>
+                    </div></fieldset>
+           <fieldset>
+                    <label for="birthDate">تاريخ الميلاد<span class="required">*</span></label>
+                    <input id="birthDate" name="birthDate" type="date" required>
+           </fieldset>
+           <fieldset>
+                    <label for="email">البريد الالكتروني<span class="required">*</span></label>
+                    <input id="email" name="email" type="email" placeholder="example@email.com" required>
+</fieldset>
+<fieldset>
+                    <label for="phone">رقم الهاتف<span class="required">*</span></label>
+                    <input id="phone" name="phone" type="tel" placeholder="+90 5xx xxx xxxx" required>
+</fieldset>
+<fieldset>
+
+                    <label for="residence">مكان الاقامة<span class="required">*</span></label>
+                    <input id="residence" name="residence" type="text" placeholder="المدينة / المحافظة">
+       </fieldset>
+
+                <!-- المؤهل والتخرج -->
+                <fieldset>
+                   
+
+                    <label for="education">المؤهل العلمي<span class="required">*</span></label>
+                    <select id="education" name="education">
+                        <option value="">اختر المؤهل</option>
+                        <option>ثانوي</option>
+                        <option>دبلوم</option>
+                        <option>بكالوريوس</option>
+                        <option>ماجستير</option>
+                        <option>دكتوراه</option>
+                    </select>
+      </fieldset>
+      <fieldset>
+                    <label for="specialization">التخصص<span class="required">*</span></label>
+                    <input id="specialization" name="specialization" type="text" placeholder="مثال: هندسة معلوماتية" required>
+</fieldset>
+<fieldset>
+                    <label for="gradYear">سنة التخرج<span class="required">*</span></label>
+                    <input id="gradYear" name="gradYear" type="number" min="1900" max="2100" placeholder="سنة التخرج" required>
+</fieldset>
+
+                   <fieldset>   <label for="otherSkills"> لشهادات أو الدورات التدريبية ذات الصلة:<span class="required">*</span></label>
+                    <input id="otherSkills" name="otherSkills" type="text" placeholder="اكتب إجابتك هنا..." required>
+                </fieldset>
+<fieldset>
+ <p class="question">هل لديك خبرة سابقة في مجال التدريب أو التيسير؟<span class="required">*</span></p>
+                    <div class="radio-group">
+                        <label><input type="radio" name="training" value="نعم" required> نعم</label>
+                        <label><input type="radio" name="training" value="لا" checked> لا</label>
+                    </div>
+                    <div> 
+                    <label for="ok"> إذا كانت الإجابة نعم، يرجى التوضيح:<span class="required">*</span></label>
+                    <input id="ok" name="ok" type="text" placeholder="اكتب إجابتك هنا..." required>
+                </div>
+</fieldset>
+<fieldset>
+ <p class="question">هل سبق أن عملت مع منظمات أو مؤسسات تعليمية/تدريبية؟<span class="required">*</span></p>
+                    <div class="radio-group">
+                        <label><input type="radio" name="traini" value="نعم" required> نعم</label>
+                        <label><input type="radio" name="traini" value="لا" checked> لا</label>
+                    </div>
+                    <div> 
+                    <label for="ok">    إذا كانت الإجابة نعم، يرجى ذكر أسماء المؤسسات أو طبيعة العمل:<span class="required">*</span></label>
+                    <input id="ok" name="ok" type="text" placeholder="اكتب إجابتك هنا..." required>
+                </div>
+</fieldset>
+    <fieldset>
+               
+
+                    <p class="question">البرامج التي تجيد العمل عليها (اختر ما ينطبق)<span class="required">*</span></p>
+                    <div class="checkbox-grid">
+                        <ul>
+                      <li>  <label><input type="checkbox" name="skills" value="Google Meet" required> Google Meet</label></li>
+                        
+                        <li> <label><input type="checkbox" name="skills" value="Zoom"> Zoom</label></li>
+                        
+                       <li>  <label><input type="checkbox" name="skills" value="PowerPoint"> PowerPoint</label></li>
+                        
+                       <li>  <label><input type="checkbox" name="skills" value="Excel" required> Excel</label></li>
+                        
+                       <li>  <label><input type="checkbox" name="skills" value=" Word"> Word </label></li>
+                        
+                      <li>   <label><input type="checkbox" name="skills" value="أدوات أخرى">   أدوات أخرى </label></li>
+                        </ul>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <div class="question">
+  <h3>مهارات التواصل والعمل الجماعي (قيّم نفسك):</h3>
+  <div class="scale">
+    <label>
+      <input type="radio" name="communication" value="1" required>
+      1 <br> ضعيف
+    </label>
+    <label>
+      <input type="radio" name="communication" value="2">
+      2
+    </label>
+    <label>
+      <input type="radio" name="communication" value="3">
+      3 <br> متوسط
+    </label>
+    <label>
+      <input type="radio" name="communication" value="4">
+      4
+    </label>
+    <label>
+      <input type="radio" name="communication" value="5">
+      5 <br> ممتاز
+    </label>
+  </div>
+</div>
+
+                </fieldset>
+                  <fieldset>
+               
+
+                    <p class="question">    اللغات التي تتقنها:<span class="required">*</span></p>
+                    <div class="checkbox-grid">
+                        <ol type="1">
+                      <li>  <label><input type="checkbox" name="skil" value="العربية" required> العربية</label></li>
+                        
+                        <li> <label><input type="checkbox" name="skil" value="الإنجليزية"> الإنجليزية</label></li>
+                        
+                       <li>  <label><input type="checkbox" name="skil" value="Figma"> Figma</label></li>
+                        
+                       <li>  <label><input type="checkbox" name="skil" value="أخرى" required> أخرى</label></li>
+                        
+                
+                        </ol>
+                    </div>
+                </fieldset>
+                
+                   <fieldset>   <label for="kkk">  لماذا ترغب بالانضمام كميسر/ة في مكتب التدريبات؟<span class="required">*</span></label>
+                    <input id="kkk" name="kkk" type="text" placeholder="   نص الإجابة قصير" required>
+                </fieldset>
+
+                
+                   <fieldset>   <label for="kkk">        ما هي نقاط القوة لديك في مجال التدريب أو التيسير؟<span class="required">*</span> </label>
+                    <input id="yyy" name="yyy" type="text" placeholder="   نص الإجابة قصير" required>
+                </fieldset>
+
+                
+                   <fieldset>   <label for="kkk">     كيف تتعامل مع المواقف الصعبة أو المتدربين غير المتعاونين؟ <span class="required">*</span> </label>
+                    <input id="yyy" name="yyy" type="text" placeholder="   نص الإجابة قصير" required>
+                </fieldset>
+                
+                <fieldset>  <p class="question">    هل تستطيع الالتزام بساعات التدريب المطلوبة؟<span class="required">*</span></p>
+                    <div class="radio-group">
+                        <label><input type="radio" name="bran" value="نعم" required> نعم</label>
+                        <label><input type="radio" name="bran" value="لا" checked> لا</label>
+                    </div></fieldset>
+                  
+                    
+                
+                <fieldset>  <p class="question">   هل لديك مانع من السفر في حال تطلب التدريب ذلك؟<span class="required">*</span></p>
+                    <div class="radio-group">
+                        <label><input type="radio" name="branding" value="نعم" required> نعم</label>
+                        <label><input type="radio" name="branding" value="لا" checked> لا</label>
+                    </div></fieldset>
+
+                    
+                   <fieldset>   <label for="otherSkills">  ملاحظات أخرى<span class="required">*</span></label>
+                    <input id="otherSkills" name="otherSk" type="text" placeholder="اكتب إجابتك هنا..." required>
+                </fieldset>
+
+                  <fieldset>
+                    <label class="agree">
+                        <input type="checkbox" name="consent" required>
+                        أقر بأن جميع المعلومات المقدمة صحيحة ويمكن التواصل معي عبر البيانات أعلاه.
+                    </label>
+                
+                </fieldset>
+                    
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">إرسال الطلب</button>
+                    
+                    <button type="reset" class="btn-secondary">إعادة تعيين</button>
+                </div>
+
+            </form>
+
+            <footer class="card-footer">
+               <fieldset>
+                    <label class="agree">
+                      <p><span class="required">*</span>نشكرك على تعبئة هذا النموذج واهتمامك بالانضمام إلى الأكاديمية التدريبية للخدمات الإدارية.
+نحن نؤمن أن الإبداع هو حجر الأساس في تقديم تجربة تعليمية متميزة، ولهذا نبحث عن مصممين يشاركوننا الرؤية والرسالة.
+
+سنعمل على مراجعة كافة الطلبات بعناية، وسيتم التواصل مع المرشحين الذين تنطبق عليهم المعايير المطلوبة.
+
+كل التوفيق في مسيرتك، ونأمل أن نلتقي قريبًا في فريقنا " .</p>
+                <hr>
+                   <input type="text" placeholder="نص الإجابة قصير">
+                </fieldset>
+                    
+            </footer>
+        </section>
+    </main>
+    <script>
+document.querySelector('.survey-form').addEventListener('submit', function(e) {
+    e.preventDefault(); // منع الإرسال مؤقتاً
+
+    let formValid = true; // حالة النموذج
+    let firstInvalid = null;
+
+    // جميع الحقول المطلوبة
+    const requiredFields = this.querySelectorAll('[required]');
+
+    requiredFields.forEach(field => {
+        if (field.type === 'radio') {
+            // تحقق من وجود اختيار في مجموعة الراديو
+            const radioGroup = this.querySelectorAll(`[name="${field.name}"]`);
+            const checked = Array.from(radioGroup).some(r => r.checked);
+            if (!checked) {
+                formValid = false;
+                if (!firstInvalid) firstInvalid = radioGroup[0];
+            }
+        } else if (field.type === 'checkbox') {
+            // تحقق من اختيار checkbox واحد على الأقل
+            if (!field.checked) {
+                formValid = false;
+                if (!firstInvalid) firstInvalid = field;
+            }
+        } else if (!field.value.trim()) {
+            formValid = false;
+            if (!firstInvalid) firstInvalid = field;
+        }
+    });
+
+    if (!formValid) {
+        alert('الرجاء تعبئة جميع الحقول المطلوبة قبل الإرسال.');
+        if (firstInvalid) firstInvalid.focus();
+        return false;
+    }
+
+    // إذا كل شيء صحيح يمكن الإرسال فعلياً
+    this.submit();
+});
+</script>
+
+</body>
+
+</html>
